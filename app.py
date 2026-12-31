@@ -63,7 +63,7 @@ with st.sidebar:
     st.header("⚙️ إعدادات IQ_Med")
     base_url = st.text_input(
         "رابط التطبيق للباركود:",
-        value="http://localhost:8501",
+        value="[https://iq-med-iraq.streamlit.app](https://iq-med-iraq.streamlit.app)",
         help="ضع رابط الشبكة المحلية أو رابط الموقع بعد الرفع ليعمل الباركود من أي موبايل."
     )
     st.info("🔑 رمز الطبيب التجريبي لفتح الهوية وإضافة الزيارات: **1234**")
